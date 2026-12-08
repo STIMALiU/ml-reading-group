@@ -127,10 +127,28 @@ Nguyen et al.
 <br>
 https://arxiv.org/abs/2102.04014
 
+Our rating: 2.5 ± 0.37
+
 __Week 51 (Dec 16)__
 <br>
-__Topic: Hot topics: ?__
-_- Host: ?_
+__Topic: Hot topics: Optimizers__
+_- Host: Martin_
+<br>
+Muon: An optimizer for hidden layers in neural networks
+<br>
+Jordan Keller
+<br>
+https://kellerjordan.github.io/posts/muon/
+<br>
+
+Some more references:
+<br>
+https://arxiv.org/pdf/2502.16982
+<br>
+https://openreview.net/pdf?id=hErdffTsLu
+<br>
+https://openreview.net/pdf?id=xUQ0Gw11NL
+
 
 ## Earlier sessions
 * [VT 2026](archive/2026vt.md)
