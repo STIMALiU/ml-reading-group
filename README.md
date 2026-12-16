@@ -149,6 +149,8 @@ https://openreview.net/pdf?id=hErdffTsLu
 <br>
 https://openreview.net/pdf?id=xUQ0Gw11NL
 
+Our rating: 4 ± 0.0
+
 
 ## Earlier sessions
 * [VT 2026](archive/2026vt.md)
